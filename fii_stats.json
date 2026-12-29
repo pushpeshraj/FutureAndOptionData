@@ -1,9 +1,9 @@
 {
   "title": "FII Derivative Statistics",
-  "report_date": "2026-12-28",
-  "report_date_display": "28 Dec 2026",
-  "fetched_at_ist": "29 Dec 2026, 06:00 AM IST",
-  "source_url": "https://nsearchives.nseindia.com/content/fo/fii_stats_28-Dec-2026.xls",
+  "report_date": "2026-12-29",
+  "report_date_display": "29 Dec 2026",
+  "fetched_at_ist": "30 Dec 2026, 03:41 AM IST",
+  "source_url": "https://nsearchives.nseindia.com/content/fo/fii_stats_29-Dec-2026.xls",
   "columns": [
     "Category",
     "Buy Contracts",
@@ -16,48 +16,48 @@
   "rows": [
     {
       "Category": "Index Futures",
-      "Buy Contracts": "34717",
-      "Buy Amount (Cr)": "5967.06",
-      "Sell Contracts": "39463",
-      "Sell Amount (Cr)": "6790.77",
-      "OI Contracts": "220197",
-      "OI Amount (Cr)": "37745.29"
+      "Buy Contracts": "21682",
+      "Buy Amount (Cr)": "3710.87",
+      "Sell Contracts": "40063",
+      "Sell Amount (Cr)": "6818.25",
+      "OI Contracts": "150049",
+      "OI Amount (Cr)": "25695.71"
     },
     {
       "Category": "Index Options",
-      "Buy Contracts": "12972721",
-      "Buy Amount (Cr)": "2165617.61",
-      "Sell Contracts": "13079233",
-      "Sell Amount (Cr)": "2184949.80",
-      "OI Contracts": "3384306",
-      "OI Amount (Cr)": "575015.13"
+      "Buy Contracts": "26440342",
+      "Buy Amount (Cr)": "4430578.74",
+      "Sell Contracts": "26379901",
+      "Sell Amount (Cr)": "4419169.22",
+      "OI Contracts": "1682843",
+      "OI Amount (Cr)": "281270.48"
     },
     {
       "Category": "Stock Futures",
-      "Buy Contracts": "1386613",
-      "Buy Amount (Cr)": "91958.64",
-      "Sell Contracts": "1341214",
-      "Sell Amount (Cr)": "89486.94",
-      "OI Contracts": "6381832",
-      "OI Amount (Cr)": "424107.59"
+      "Buy Contracts": "421079",
+      "Buy Amount (Cr)": "27304.76",
+      "Sell Contracts": "433856",
+      "Sell Amount (Cr)": "28529.87",
+      "OI Contracts": "6054271",
+      "OI Amount (Cr)": "399338.61"
     },
     {
       "Category": "Stock Options",
-      "Buy Contracts": "408685",
-      "Buy Amount (Cr)": "29149.83",
-      "Sell Contracts": "379726",
-      "Sell Amount (Cr)": "27078.14",
-      "OI Contracts": "1404940",
-      "OI Amount (Cr)": "97326.98"
+      "Buy Contracts": "162209",
+      "Buy Amount (Cr)": "12139.18",
+      "Sell Contracts": "158322",
+      "Sell Amount (Cr)": "11592.22",
+      "OI Contracts": "328379",
+      "OI Amount (Cr)": "22751.10"
     },
     {
       "Category": "Total",
-      "Buy Contracts": "14802736",
-      "Buy Amount (Cr)": "2292693.14",
-      "Sell Contracts": "14839636",
-      "Sell Amount (Cr)": "2308305.65",
-      "OI Contracts": "11391275",
-      "OI Amount (Cr)": "1134194.99"
+      "Buy Contracts": "27045312",
+      "Buy Amount (Cr)": "4473733.55",
+      "Sell Contracts": "27012142",
+      "Sell Amount (Cr)": "4466109.56",
+      "OI Contracts": "8215542",
+      "OI Amount (Cr)": "729055.90"
     }
   ]
 }
